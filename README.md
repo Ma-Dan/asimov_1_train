@@ -16,6 +16,8 @@ The current phase targets the **12-DOF lower body** (both legs, 6 DOF each); the
 upper body is frozen as fixed joints in the URDF. The single registered task is
 `asimov_stand`.
 
+https://github.com/user-attachments/assets/e6d2554c-5ce3-45a5-b3ce-59663aeca470
+
 ## Start
 
 ### Install Dependencies
